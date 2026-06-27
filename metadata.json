@@ -1,0 +1,6 @@
+{
+  "name": "Mood Quotes",
+  "description": "Daily personalized motivational quotes and mindfulness tasks tailored to your mood.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
